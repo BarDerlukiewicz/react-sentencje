@@ -1,10 +1,9 @@
-function Sentencja({tekst, autor}) {
+function Sentencja({ tekst, autor }) {
     return (
         <article className="sentencja">
             <p>{tekst}</p>
-            <p className="autor">- {autor}</p>
+            {autor && <p className="autor">— {autor}</p>}
         </article>
     );
 }
-
 export default Sentencja;
